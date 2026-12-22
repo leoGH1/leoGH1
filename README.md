@@ -1,16 +1,21 @@
-## Hi there 👋
+# Léo
 
-<!--
-**leoGH1/leoGH1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+42 student.
 
-Here are some ideas to get you started:
+I mainly write **C** and have some experience with **C++**.
+Currently learning **Zig**, **Python**, and improving my C++ skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![Zig](https://img.shields.io/badge/Zig-F7A41D?style=flat&logo=zig&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+## Projects
+
+**Memory Allocator** — A custom implementation of `malloc`, `free`,
+and `realloc` in C.
+
+**Dungeon Crawler** — A work-in-progress game built with C++ and Zig,
+using a polyglot architecture.
